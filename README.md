@@ -1,6 +1,7 @@
 # 💫 About Me:
 🚀 Aspiring Full Stack Developer ☁️ Cloud Computing Undergraduate |@SSUET 💻 Building ideas into digital experiences 📈 Always learning.
-
+Founder & CEO :VELNOX CREATIVES
+https://velnox-creatives--preview.app.orvisai.com/
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/Syed Daniyal zaidi) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/heyyyy_daniyal) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/syed-daniyal-zaidi-3a157826b) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/u/Dangerous_Jury2457) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Syed Daniyal zaidi) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:syeddaniyalzaidi322@gmail.com) 
