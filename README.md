@@ -18,7 +18,7 @@ Founder & CEO :VELNOX CREATIVES & DECENT UNIFORMS
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Syeddaniyalzaidi-workspace&limit=5&theme=dark&combine_all_yearly_contributions=true)
+![](https://github.com/Syeddaniyalzaidi-workspace/khanaGo.food-appworkspace&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
 [![](https://komarev.com/ghpvc/?username=Syeddaniyalzaidi-workspace&icon=0&color=0)](https://visitcount.itsvg.in)
