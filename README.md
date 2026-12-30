@@ -1,6 +1,6 @@
 # 💫 About Me:
-🚀 Aspiring Full Stack Developer ☁️ Cloud Computing Undergraduate |@SSUET 💻 Building ideas into digital experiences 📈 Always learning.
-Founder & CEO :VELNOX CREATIVES
+🚀 Full Stack Developer ☁️ Cloud Computing Undergraduate |@SSUET 💻 Building ideas into digital experiences 📈 Always learning.
+Founder & CEO :VELNOX CREATIVES & DECENT UNIFORMS
 https://velnox-creatives--preview.app.orvisai.com/
 
 ## 🌐 Socials:
